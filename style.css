@@ -1,0 +1,67 @@
+/* General pages styles */
+body{
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: aqua;
+  color: blueviolet;
+  margin: 0;
+  padding: 0;
+}
+
+/* Header styles */
+header{
+background-color: pink;
+padding: 20px;
+text-align: center;
+}
+
+header h1{
+  margin: 0;
+  color: plum;
+  text-shadow: 2px 2 px cornflowerblue
+}
+
+/* Navigation styles */
+nav a{
+  color: darksalmon;
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+nav a:hover{
+color: lightgreen;
+}
+
+/* Section styles */
+section{
+padding: 20px;
+
+}
+
+section h2{
+
+  color: indianred;
+  border-bottom: 2px solid cornsilk;
+}
+
+/* Images styles */
+img{
+transition: transform 0.5s ease ease-in-out;
+
+  display: block;
+  margin-top: 10px;
+  border: 3px ;
+   width: 150px;
+}
+
+img:hover{
+transform: scale(1.2)rotate(360)
+
+}
+
+/* Footer styles */
+footer{
+background-color: aquamarine;
+text-align: center;
+padding: 10px;
+color: azure;
+}
